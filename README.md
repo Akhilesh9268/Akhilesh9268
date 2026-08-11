@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# 👋 Hi, I'm Akhilesh Chary<br><br>### 🚀 Developer | Problem Solver | Tech Enthusiast<br><br>Welcome to my GitHub profile! I'm **Akhilesh Chary**, passionate about building useful, scalable, and meaningful software.<br><br>I enjoy exploring new technologies, solving challenging problems, and turning ideas into real-world projects. I’m constantly learning and improving my skills through hands-on development.<br><br>---<br><br>## 🧑‍💻 About Me<br><br>* 🔭 Currently working on **interesting projects and learning new technologies**<br>* 🌱 Continuously improving my **development and problem-solving skills**<br>* 💡 Interested in **software development, technology, and innovation**<br>* 🎯 Focused on building projects that are **practical and impactful**<br>* 🤝 Open to **collaborating on interesting projects**<br>* 📚 Always learning something new<br><br>---<br><br>## 🛠️ Technologies & Tools<br><br>**Languages**<br>`Java` `Python` `JavaScript` `C` `C++`<br><br>**Web & Development**<br>`HTML` `CSS` `JavaScript` `React`<br><br>**Tools**<br>`Git` `GitHub` `VS Code` `Linux`<br><br>> *Currently learning and experimenting with more technologies.*<br><br>---<br><br>## 📌 Featured Projects<br><br>Here are some of the projects I've worked on:<br><br>🔹 **Project 1** — Add a short description of your project here.<br>🔹 **Project 2** — Add a short description of your project here.<br>🔹 **Project 3** — Add a short description of your project here.<br><br>Check out my repositories to see more of my work!<br><br>---<br><br>## 📊 GitHub<br><br>I believe in learning by building, contributing, and continuously improving.<br><br>⭐ If you find any of my projects useful, feel free to star them!<br><br>---<br><br>## 🤝 Let's Connect<br><br>I'm always interested in connecting with developers, collaborating on projects, and discussing technology.<br><br>**Thanks for visiting my profile! 🚀**<br><br>---<br><br>### 💻 Keep Learning. Keep Building. Keep Growing. 🚀<br>
 
-<!--
-**Akhilesh9268/Akhilesh9268** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/K AKHILESH) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kakhileshchary561@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Akhilesh9268&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Akhilesh9268&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Akhilesh9268&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=Akhilesh9268&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
